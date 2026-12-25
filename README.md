@@ -1,0 +1,2 @@
+# .glb-
+for ai agents 
